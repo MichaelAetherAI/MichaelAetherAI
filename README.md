@@ -6,7 +6,7 @@ This is where the setups from my X posts live, in a form you can copy.
 
 **Start here**
 
-- [**grok-bot-ecommerce**](https://github.com/MichaelAetherAI/grok-bot-ecommerce): 15 Grok Bot templates for an online store, 8 copy-paste prompts and the approval rules I'd set before a bot touches money.
+- [**grok-bot-ecommerce**](https://github.com/MichaelAetherAI/grok-bot-ecommerce): 14 Grok Bot templates for an online store, 8 copy-paste prompts and the approval rules I'd set before a bot touches money.
 
 **Read the full stories on X**
 
